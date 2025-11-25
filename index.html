@@ -1,0 +1,176 @@
+<html>
+
+<head>
+    <title> practical</title>
+</head>
+
+<body>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            ;
+        }
+
+        nav {
+            height: 35px;
+            background-color: #450693;
+            padding-top: 8px;
+        }
+
+        a {
+            color: #FFC400;
+            font-size: large;
+            text-decoration: none;
+            margin: 5px 10px;
+        }
+
+        #home {
+            padding: 30px;
+            height: 650px;
+            background-color: #FFC400;
+            border-bottom: 2px solid #8C00FF;
+        }
+
+        #about {
+            height: 650px;
+            background-color: #FFC400;
+            border-bottom: 2px solid #8C00FF;
+        }
+
+        #contact {
+            height: 650px;
+            background-color: #FFC400;
+            border-bottom: 2px solid #8C00FF;
+        }
+
+        .first-img {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        #para {
+            padding: 10px;
+        }
+
+        h1 {
+            padding: 12px;
+        }
+        #pack-img{
+            height: 380px;
+            width: 300px;
+        }
+        #pack {
+            display: flex;
+            justify-content: space-around;
+        }
+        #price-btn, #enq-btn {
+            width: 300px;
+            height: 50px;
+            background-color: #450693;
+            color: #FFC400;
+            font-size: large;
+        }
+        #form-box{
+            margin: 40px;
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            justify-content: space-around;
+            height: 350px;
+        }
+        .ip{
+            height: 30px;
+            background-color: #FFC400;
+            color: #450693;
+            border-color: #8C00FF;
+        } 
+    </style>
+    <header>
+        <nav>
+            <a href="#home">
+                HOME
+            </a>
+            <a href="#about">
+                ABOUT
+            </a>
+            <a href="#contact">
+                CONTACT
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <center>
+                <h1> Hey hello, welcome to tourist landing page! </h1>
+                <img class="first-img" src="gt.webp" />
+                <p id="para">The Golden Temple in Amritsar is Sikhism's holiest shrine, renowned for its stunning,
+                    gold-plated architecture set within a serene sacred pool. It serves as a powerful symbol of equality
+                    and universal brotherhood, welcoming people from all walks of life. Visitors can experience its
+                    tranquil atmosphere and participate in the massive daily langar (free community kitchen) that
+                    embodies its core values of service and humility.</p>
+                <span>Information Link</span>
+                <span> <a style="color: blue" href="https://en.wikipedia.org/wiki/Golden_Temple" target="_blank">
+                        https://en.wikipedia.org/wiki/Golden_Temple</a></span>
+            </center>
+        </section>
+        <section id="about">
+            <center>
+                <div>
+                    <h1> We provide tourist packages.... </h1>
+                </div>
+                <div id="pack">
+                    <span>
+                        <div>
+                            <img id="pack-img" src="india gate.jpg" />
+                        </div>
+                        <button id="price-btn">Rupees 10,000</button>
+                    </span>
+                    <span>
+                        <div>
+                            <img id="pack-img" src="hm.webp" />
+                        </div>
+                        <button id="price-btn">Rupees 50,000</button>
+                    </span>
+                    <span>
+                        <div>
+                            <img id="pack-img" src="red fort.avif" />
+                        </div>
+                        <button id="price-btn">Rupees 1,00,000</button>
+                    </span>
+                </div>
+                <p id="para">Indian tourism is a tapestry of vivid landscapes, ancient history, and vibrant cultures that coalesce into an unparalleled travel experience. The subcontinent offers an incredible range of destinations, from the snow-capped peaks of the Himalayas in the north to the serene, palm-fringed backwaters of Kerala in the south. Travelers can wander through bustling metropolitan cities that serve as modern economic hubs, like Mumbai and Delhi, or find peace in the quiet, spiritual towns of Varanasi and Rishikesh. The architectural marvels of India are world-renowned; the Taj Mahal in Agra stands as an eternal monument to love, while the intricate carvings of the temples in Hampi and Khajuraho display the artistic genius of bygone eras. These landmarks not only serve as tourist attractions but also as storytellers of India’s rich and complex past.</p>
+            </center>
+        </section>
+        <section id="contact"> 
+            <center>
+                <h1> Contact Us</h1>
+            <form id="form-box">
+                <input class="ip" id="name" placeholder="Enter your name" type="text"/>
+                <input class="ip" id="phone" placeholder="Enter your number" type="text"/>
+                <input class="ip" id="email" placeholder="Enter your email" type="email"/>
+                <button onclick="validateForm(e)" id="enq-btn"> SEND ENQUIRY</button>
+                <h2>OR</h2>
+                <button  id="price-btn"><a href="tel:+918448800993">CALL</a></button>
+            </form>
+            </center>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script>
+        document.getElementById('enq-btn').onclick = validateForm;
+        function validateForm(e){
+            e.stopPropagation();
+            e.preventDefault();
+            const number=document.getElementById("phone").value;
+            if(!number?.length){
+                window.alert("Phone number is mandatory")
+            }
+        }
+    </script>
+
+</body>
+
+</html>
